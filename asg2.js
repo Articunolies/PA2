@@ -273,7 +273,7 @@ function drawAllShapes(){
    var colorMuzzle = [0.87, 0.76, 0.70, 1.0];
    var colorHoof = [0.1, 0.1, 0.1, 1.0];
    var colorSpot = [0.15, 0.15, 0.15, 1.0];
-   var colorHorn = [0.92, 0.86, 0.74, 1.0];
+   var colorHorn = [0.15, 0.15, 0.15, 1.0];
    var colorBelly = [0.9, 0.9, 0.9, 1.0];
    var colorEye = [0.05, 0.05, 0.05, 1.0];
    var colorNostril = [0.2, 0.1, 0.1, 1.0];
@@ -366,19 +366,19 @@ function drawAllShapes(){
    g_cubes.hornL.color = colorHorn;
    g_cubes.hornL.matrix.set(g_matrices.headCoord);
    g_cubes.hornL.matrix.scale(0.05, 0.06, 0.10);
-   g_cubes.hornL.matrix.translate(-1.9, 3.0, -6.2);
+   g_cubes.hornL.matrix.translate(-1.9, 3.0, -4.7);
    g_cubes.hornL.render();
 
    g_cubes.hornR.color = colorHorn;
    g_cubes.hornR.matrix.set(g_matrices.headCoord);
    g_cubes.hornR.matrix.scale(0.05, 0.06, 0.10);
-   g_cubes.hornR.matrix.translate(0.9, 3.0, -6.2);
+   g_cubes.hornR.matrix.translate(0.9, 3.0, -4.7);
    g_cubes.hornR.render();
 
    g_cubes.eyeL.color = colorEye;
    g_cubes.eyeL.matrix.set(g_matrices.headCoord);
    g_cubes.eyeL.matrix.scale(0.03, 0.03, 0.02);
-   g_cubes.eyeL.matrix.translate(-1.0, 2.2, -7.8);
+   g_cubes.eyeL.matrix.translate(-1.0, 2.2, -6.0);
    g_cubes.eyeL.render();
 
    g_cubes.eyeR.color = colorEye;
