@@ -1,0 +1,75 @@
+<!-- Justin Lam -->
+<!-- jlam53@ucsc.edu -->
+<!-- No notes to grader -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+	<meta charset="utf-8" />
+	<title>Paint Program</title>
+	<style>
+	  body {
+	    font-family: Arial, sans-serif;
+	    background-color: #f0f0f0;
+	  }
+	  canvas {
+	    border: 2px solid #333;
+	  }
+	  #fpsCounter {
+	    font-size: 18px;
+	    font-weight: bold;
+	    color: #0066cc;
+	    display: block;
+	    margin: 10px 0;
+	  }
+	  .slider {
+	    width: 200px;
+	  }
+	</style>
+  </head>
+
+  <body onload="main()">
+	<canvas id="webgl" width="400" height="400">
+	Please use a browser that supports "canvas"
+	</canvas>
+
+	<br>
+	<span id="fpsCounter"></span>
+
+	<br><br>
+	<span>Camera Rotation Left/Right</span>
+	<input type="range" class="slider" min="-180" max="180" value="0" id="globalRotationSlider_y">
+	<br>
+	<span>Camera Rotation Up/Down</span>
+	<input type="range" class="slider" min="-180" max="180" value="0" id="globalRotationSlider_x">	
+
+	<br><br><br>
+	<span>Head Rotation</span>
+	<input type="range" class="slider" min="-45" max="45" value="0" id="headRotationSlider">
+	<button id="toggleAnimationButton_Head">Toggle Animation</button>
+	<br>
+	<span>Ear Rotation</span>
+	<input type="range" class="slider" min="-45" max="45" value="0" id="earRotationSlider">
+	<button id="toggleAnimationButton_Ear">Toggle Animation</button>
+
+	<br><br>
+	<span>Leg Rotations</span>
+	<button id="toggleAnimationButton_Legs">Toggle Animation</button>
+	<br>
+	<input type="range" class="slider" min="-45" max="45" value="0" id="leg_front_rightRotationSlider">
+	<input type="range" class="slider" min="-45" max="45" value="0" id="leg_front_leftRotationSlider">
+	<br>
+	<input type="range" class="slider" min="-45" max="45" value="0" id="leg_back_rightRotationSlider">
+	<input type="range" class="slider" min="-45" max="45" value="0" id="leg_back_leftRotationSlider">
+
+
+	<script src="./lib/cuon-matrix-cse160.js"></script>
+	<script src="./lib/cuon-utils.js"></script>
+	<script src="./lib/webgl-utils.js"></script>
+	<script src="./lib/webgl-debug.js"></script>
+
+	<script src="./Triangle.js"></script>
+	<script src="./Cube.js"></script>
+	<script src="./asg2.js"></script>
+  </body>
+</html>
